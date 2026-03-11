@@ -1,4 +1,4 @@
-﻿namespace Round1_T6_WEX_Test.Models;
+﻿namespace App.Models;
 
 public sealed record BracketValidationResult(
 	bool IsValid,

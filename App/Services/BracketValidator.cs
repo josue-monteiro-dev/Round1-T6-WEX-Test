@@ -1,6 +1,6 @@
-﻿using Round1_T6_WEX_Test.Models;
+﻿using App.Models;
 
-namespace Round1_T6_WEX_Test.Services;
+namespace App.Services;
 
 public interface IBracketValidator
 {
